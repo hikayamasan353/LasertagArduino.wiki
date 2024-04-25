@@ -64,11 +64,29 @@ and _N_ is **message value**.
 ## MilesTag 2 protocol commands
 
 0x80XXE8 - Add health 0-100 (0x00-0x64)
-Adds health of certain value
+
+_Adds health of certain value_
 
 0x81XXE8 - Add ammo 0-100 (0x00-0x64)
-Adds ammo of certain value
+
+_Adds ammo of certain value_
 
 0x82xxE8 - Reserved
 
-0x83XXE8
+0x83XXE8 - Commands:
+
+***
+
+0x8300E8 - Admin kill
+
+_Instakills the player_
+
+0x8301E8 - Pause/Unpause
+
+Temporarily places the player off the game for a pause
+
+0x8303E8 - Restore default settings
+
+0x8305E8 - Start new game (immediately)
+
+_Starts a new game right in the moment._
