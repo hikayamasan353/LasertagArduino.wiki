@@ -8,7 +8,9 @@ The **MilesTag 2 protocol** is a variant of **Sony SIRC** protocol. While develo
 
 where _packet_ is the packet, and _nbits_ is the number of bits.
 
-I didn't know anything about implementation of MilesTag 2 protocol in IRremote, simply because there was none. But in reality, it's Sony SIRC protocol.
+I didn't know anything about implementation of **MilesTag 2 protocol** in **IRremote**, simply because there was **none**. But in reality, it's **Sony SIRC protocol**.
+
+On this wiki page, information provided by **Christopher Malton** will be shared. Future updates will be added.
 
 
 ***
@@ -53,7 +55,7 @@ _0xE8_ is used as a general message ending marker.
 
 Overally, the **hex value** of the message packet will be:
 
-_0xMMNNE8_ 
+> _0xMMNNE8_ 
 
 where _M_ is **message ID**,
 and _N_ is **message value**.
@@ -61,7 +63,7 @@ and _N_ is **message value**.
 
 ***
 
-## MilesTag 2 protocol commands
+## MilesTag 2 protocol messages
 
 0x80XXE8 - Add health 0-100 (0x00-0x64)
 
@@ -83,10 +85,22 @@ _Instakills the player_
 
 0x8301E8 - Pause/Unpause
 
-Temporarily places the player off the game for a pause
+_Temporarily places the player off the game for a pause_
 
 0x8303E8 - Restore default settings
+
+0x8304E8 - Respawn
+
+_Respawns a dead player without terminating the ongoing game (???)._
 
 0x8305E8 - Start new game (immediately)
 
 _Starts a new game right in the moment._
+
+0x8306E8 - Full ammo
+
+_Rearms the player's magazines_
+
+0x8307E8 - Game over
+
+_Terminates the ongoing game_
