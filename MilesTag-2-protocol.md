@@ -1,0 +1,41 @@
+**The MilesTag 2 protocol** is the very commonly used protocol for laser tag systems. Leading commercial manufacturers such as LASERWAR are using exactly this protocol.
+
+The **MilesTag 2 protocol** is a variant of **Sony SIRC** protocol. While developing the system, I used lots of ways to do IR transmission - by using hardware PWM etc - until I mastered the very marvellous library, **IRremote**...
+
+I didn't know anything about implementation of MilesTag 2 protocol in IRremote, simply because there was none. But in reality, it's Sony SIRC protocol.
+
+**MilesTag 2 protocol** uses **pulse distance width data** with **36, 38 and 56 kHz** carrier. However, **40 kHz** (as implemented in this system by using SIRC commands) can also possibly be used.
+Just like **SIRC**, it uses:
+* 2400 us header mark
+* 600 us zero mark
+* 1200 us one mark
+* 600 us space (both header, zero and one).
+
+However, the difference between **SIRC** and **MilesTag 2** is that **MilesTag 2** is **little endian (MSB first)**, while **SIRC** is **big endian (LSB first)**.
+
+**MilesTag 2 protocol** uses these types of signals: **gunfire** and **message.**
+
+**Gunfire packet** goes this way:
+
+_[Header]-[0ppppppp]-[ttdddd]._
+
+Where:
+
+_p_ - player ID (0-127, 7 bits). NOTE: First bit in the byte is ALWAYS zero to distinguish message from gunfire!!!
+
+_t_ - team ID (0-3, 2 bits).
+
+_d_ - damage (0-15, 4 bits).
+
+**Message packet** goes this way:
+
+_[Header]-[1mmmmmmm]-[nnnnnnnn]-[0xE8]_
+
+Where:
+
+_m_ - message ID (0x80-0xFF, 8 bits). NOTE: First bit in the byte is ALWAYS one to distinguish message from gunfire!!!
+
+_n_ - message value
+
+_0xE8_ is used as a general message ending marker.
+
