@@ -1,7 +1,9 @@
 # About laser tag
 
 **Laser tag** is a **tactical combat simulation game**, which (despite it's name) uses **infrared LEDs**, just like a **TV remote**, to deliver hits.
-Unlike **airsoft and paintball** which use **physical projectiles** that can **injure** players, **laser tag**, because it uses **IR LEDs**, is inherently **safe** and **not painful**, and therefore can be played without protective equipment (although it's advisable for both authentic military look and protecting yourself from falls and branches and other hazards). While **airsoft and paintball** game events usually **restrict player ages** to **adults and teens** only (although **kids paintball markers** such as **JT Splatmaster** exist and are used by fields, **kids and teens/adults CANNOT play paintball together**), **laser tag** can be played by kids as **young as five (!!!)**; as well as **kids and adults CAN play laser tag together.**
+Unlike **airsoft and paintball** which use **physical projectiles** that can **injure** players, **laser tag**, because it uses **IR LEDs**, is inherently **safe** and **not painful**, and therefore can be played without protective equipment (although it's advisable for both authentic military look and protecting yourself from falls and branches and other hazards).
+
+While **airsoft and paintball** game events usually **restrict player ages** to **adults and teens** only (although **kids paintball markers** such as **JT Splatmaster** exist and are used by fields, **kids and teens/adults CANNOT play paintball together**), **laser tag** can be played by kids as **young as five (!!!)**; as well as **kids and adults CAN play laser tag together.**
 
 ## Myths about laser tag
 
