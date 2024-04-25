@@ -1,8 +1,18 @@
+# MilesTag 2 protocol
+
 **The MilesTag 2 protocol** is the very commonly used protocol for laser tag systems. Leading commercial manufacturers such as LASERWAR are using exactly this protocol.
 
-The **MilesTag 2 protocol** is a variant of **Sony SIRC** protocol. While developing the system, I used lots of ways to do IR transmission - by using hardware PWM etc - until I mastered the very marvellous library, **IRremote**...
+The **MilesTag 2 protocol** is a variant of **Sony SIRC** protocol. While developing the system, I used lots of ways to do IR transmission - by using hardware PWM etc - until I mastered the very marvellous library, **IRremote**... And it's native support for Sony SIRC, and the magical overload of the function: 
+
+`irSend.sendSony(packet, nbits);`
+
+where _packet_ is the packet, and _nbits_ is the number of bits.
 
 I didn't know anything about implementation of MilesTag 2 protocol in IRremote, simply because there was none. But in reality, it's Sony SIRC protocol.
+
+
+***
+
 
 **MilesTag 2 protocol** uses **pulse distance width data** with **36, 38 and 56 kHz** carrier. However, **40 kHz** (as implemented in this system by using SIRC commands) can also possibly be used.
 Just like **SIRC**, it uses:
@@ -13,11 +23,13 @@ Just like **SIRC**, it uses:
 
 However, the difference between **SIRC** and **MilesTag 2** is that **MilesTag 2** is **little endian (MSB first)**, while **SIRC** is **big endian (LSB first)**.
 
+## MilesTag 2 protocol signals
+
 **MilesTag 2 protocol** uses these types of signals: **gunfire** and **message.**
 
 **Gunfire packet** goes this way:
 
-_[Header]-[0ppppppp]-[ttdddd]._
+> _[Header]-[0ppppppp]-[ttdddd]._
 
 Where:
 
@@ -29,7 +41,7 @@ _d_ - damage (0-15, 4 bits).
 
 **Message packet** goes this way:
 
-_[Header]-[1mmmmmmm]-[nnnnnnnn]-[0xE8]_
+> _[Header]-[1mmmmmmm]-[nnnnnnnn]-[0xE8]_
 
 Where:
 
@@ -39,3 +51,24 @@ _n_ - message value
 
 _0xE8_ is used as a general message ending marker.
 
+Overally, the **hex value** of the message packet will be:
+
+_0xMMNNE8_ 
+
+where _M_ is **message ID**,
+and _N_ is **message value**.
+
+
+***
+
+## MilesTag 2 protocol commands
+
+0x80XXE8 - Add health 0-100 (0x00-0x64)
+Adds health of certain value
+
+0x81XXE8 - Add ammo 0-100 (0x00-0x64)
+Adds ammo of certain value
+
+0x82xxE8 - Reserved
+
+0x83XXE8
