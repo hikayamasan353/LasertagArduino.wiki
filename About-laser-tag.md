@@ -27,5 +27,7 @@ While **airsoft and paintball** game events usually **restrict player ages** to 
 
 Generally, in **airsoft,** there's a **"one hit rule"** - namely, **if you've been hit by a BB once, you're dead.**
 
+**Laser tag**, however, allows **hit points** just like in video games. **If you're dead, your gun won't be able** to fire for the rest of the game.
+
 Cheating in laser tag is usually done by covering the sensors with something to avoid getting hit, making yourself invincible. This is a grave violation of laser tag rules just like not calling yourself as hit when you're hit in airsoft.
 
