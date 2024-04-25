@@ -19,7 +19,7 @@ While **airsoft and paintball** game events usually **restrict player ages** to 
 
 ### "Laser tag doesn't deliver adrenaline because of no pain"
 
-Adrenaline (aka epinephrine) is a fight-or-flight hormone that is released during a risky situation. While in airsoft or paintball, adrenaline release can be attributed to anticipation of getting hurt by a paintball or a BB, getting hit by an IR beam still provides a feedback that feels just like i
+**Adrenaline** (aka **epinephrine**) is a **fight-or-flight hormone** that is released during a **risky situation**. While in airsoft or paintball, adrenaline release can be attributed to anticipation of getting hurt by a paintball or a BB, getting hit by an IR beam still provides a feedback that feels just like i
 
 ### "You can cheat in laser tag"
 
