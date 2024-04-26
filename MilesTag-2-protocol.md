@@ -104,3 +104,43 @@ _Rearms the player's magazines_
 0x8307E8 - Game over
 
 _Terminates the ongoing game_
+
+0x8308E8 - Reset clock
+
+0x8309E8 - Reserved
+
+0x830AE8 - Initialize player
+
+0x830BE8 - Explosion
+
+_Instakills the player with the explosion SFX_
+
+0x830CE8 - Initialize new game
+
+0x830DE8 - Full health
+
+_Heals player by all 100 hit points_
+
+0x830EE8 - Reserved
+
+0x830FE8 - Full armour
+
+0x8310E8 - Reserved
+
+0x8311E8 - Reserved
+
+0x8312E8 - Reserved
+
+0x8313E8 - Reserved
+
+0x8314E8 - Reset score
+
+0x8315E8 - Sensor test
+
+_Fires the hit indication for 1 second for test_
+
+0x8316E8 - Disarm player
+
+_Set ammo to 0_
+
+***
