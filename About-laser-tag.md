@@ -35,3 +35,12 @@ Cheating in laser tag is usually done by **covering the sensors** with something
 
 This, however, can be prevented by a **sensor design**, where **sensors** are located **across the whole headband or vest**, not just on certain area.
 
+***
+
+## How laser tag guns work
+
+The **laser tag gun** has **two input buttons:** **fire trigger** and **reload**, and a fire selector switch. Reloading can be done not just by the button but also by cocking the bolt on some rifles.
+
+![](https://github.com/hikayamasan353/LasertagArduino/blob/master/Fritzing/lasertag_all2_%D1%81%D1%85%D0%B5%D0%BC%D0%B0.png)
+
+
