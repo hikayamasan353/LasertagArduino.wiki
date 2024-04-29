@@ -14,7 +14,7 @@ Feel free to browse!
 For building a **laser tag gun**, you'll need:
 * **Gun body shell**
 
-For a **gun body shell**, you can use **anything**, from **old toy guns** to **cosplay replicas**, **airsoft guns**, **self-made gun bodies** and even deactivated firearms (!!!).
+For a **gun body shell**, you can use **anything**, from **old toy guns** to **cosplay replicas**, **airsoft guns**, **self-made gun bodies** and even deactivated firearms (!!!). IR magic wands can also work (Avada Kedavra! =^V^=)
 
 **IMPORTANT:** Make sure you permanently disable airsoft gun's BB firing capability!
 * **Arduino Nano**
