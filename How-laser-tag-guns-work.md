@@ -1,5 +1,7 @@
 # How laser tag guns work
 
+Basically, a **laser tag gun** works just like a **TV remote**: it uses **infrared signals** to **deliver hits**, and relies on **sensors** to **register hits**. 
+
 ## Circuitry
 
 The **laser tag gun** has **two input buttons:** **fire trigger** and **reload**, and a fire selector switch. Reloading can be done not just by the button but also by cocking the bolt on some rifles.
