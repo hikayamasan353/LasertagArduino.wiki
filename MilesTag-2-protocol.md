@@ -10,8 +10,7 @@ where _packet_ is the packet, and _nbits_ is the number of bits.
 
 I didn't know anything about implementation of **MilesTag 2 protocol** in **IRremote**, simply because there was **none**. But in reality, it's **Sony SIRC protocol**.
 
-On this wiki page, information provided by **Christopher Malton** will be shared. Future updates will be added.
-
+On this wiki page, information provided by **Christopher Malton** ([source](https://openlasertag.org/language/en/milestag-2-protocol/)) will be shared. Future updates will be added.
 
 ***
 
