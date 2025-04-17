@@ -64,81 +64,81 @@ and _N_ is **message value**.
 
 ## MilesTag 2 protocol messages
 
-0x80XXE8 - Add health 0-100 (0x00-0x64)
+**0x80XXE8** - Add health 0-100 (0x00-0x64)
 
 _Adds health of certain value_
 
-0x81XXE8 - Add ammo 0-100 (0x00-0x64)
+**0x81XXE8** - Add ammo 0-100 (0x00-0x64)
 
 _Adds ammo of certain value_
 
-0x82xxE8 - Reserved
+_0x82xxE8_ - _Reserved_
 
-0x83XXE8 - Commands:
+**0x83XXE8** - Commands:
 
 ***
 
-0x8300E8 - Admin kill
+**0x8300E8** - Admin kill
 
 _Instakills the player_
 
-0x8301E8 - Pause/Unpause
+**0x8301E8** - Pause/Unpause
 
 _Temporarily places the player off the game for a pause_
 
-0x8303E8 - Restore default settings
+**0x8303E8** - Restore default settings
 
-0x8304E8 - Respawn
+**0x8304E8** - Respawn
 
 _Respawns a dead player without terminating the ongoing game (???)._
 
-0x8305E8 - Start new game (immediately)
+**0x8305E8** - Start new game (immediately)
 
 _Starts a new game right in the moment._
 
-0x8306E8 - Full ammo
+**0x8306E8** - Full ammo
 
 _Rearms the player's magazines_
 
-0x8307E8 - Game over
+**0x8307E8** - Game over
 
 _Terminates the ongoing game_
 
-0x8308E8 - Reset clock
+**0x8308E8** - Reset clock
 
-0x8309E8 - Reserved
+_0x8309E8_ - _Reserved_
 
-0x830AE8 - Initialize player
+**0x830AE8** - Initialize player
 
-0x830BE8 - Explosion
+**0x830BE8** - Explosion
 
 _Instakills the player with the explosion SFX_
 
-0x830CE8 - Initialize new game
+**0x830CE8** - Initialize new game
 
-0x830DE8 - Full health
+**0x830DE8** - Full health
 
 _Heals player by all 100 hit points_
 
-0x830EE8 - Reserved
+_0x830EE8_ - _Reserved_
 
-0x830FE8 - Full armour
+**0x830FE8** - Full armour
 
-0x8310E8 - Reserved
+_0x8310E8_ - _Reserved_
 
-0x8311E8 - Reserved
+_0x8311E8_ - _Reserved_
 
-0x8312E8 - Reserved
+_0x8312E8_ - _Reserved_
 
-0x8313E8 - Reserved
+_0x8313E8_ - _Reserved_
 
-0x8314E8 - Reset score
+**0x8314E8** - Reset score
 
-0x8315E8 - Sensor test
+**0x8315E8** - Sensor test
 
 _Fires the hit indication for 1 second for test_
 
-0x8316E8 - Disarm player
+**0x8316E8** - Disarm player
 
 _Set ammo to 0_
 
