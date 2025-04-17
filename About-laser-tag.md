@@ -11,11 +11,25 @@ While **airsoft and paintball** game events usually **restrict player ages** to 
 
 **Laser tag** has a **very rich history** that dates back to development of **MILES** _(Multiple Integrated Laser Engagement System)_ - a system designed to **train soldiers on military exercises.**
 
-**Commercial laser tag** began with **Photon** - an invention by **George Carter III.**
+**Commercial laser tag** began with **Photon** - an invention by **George Carter III**, based on his impressions over the Star Wars (Episode IV) movie. Note: Episode IV barely has infantry combat (instead, there's fighter dogfighting - especially on Yavin).
 
-**Laser tag** can be played **not just on commercial arenas** but also in outdoor settings just like airsoft. 
+**Laser tag** can be played **not just on commercial arenas** but also in **outdoor settings** just like airsoft. 
 
-**Laser tag electronics** can be **integrated** in **various body shells:** plastic toy blasters, cosplay replica props, airsoft guns, gelsoft guns, even deactivated firearms (!!!). Modern laser tag equipment also has realistic sound effects which can mimick real gunfire.
+**Laser tag electronics** can be **integrated** in **various body shells:** plastic toy blasters, cosplay replica props, airsoft guns, gelsoft blasters, even deactivated firearms (!!!). Modern laser tag equipment also has realistic sound effects which can mimick real gunfire (for example LASERWAR's).
+
+### "Laser tag is unrealistic"
+
+Realism is a very vague and relative thing to talk about.
+
+While people praise airsoft for the replica gun and gear looks, the sad reality is that airsoft guns cannot shoot further than 50 m due to legal restrictions on airguns (pneumatic weapons), and increasing the range would mean increasing the initial velocity (which is quadratically related to muzzle energy), which would only make guns riskier than they already are. Because of this, we have to use ballistics arc aiming and hop-up tuning for longer gun range. But the effect of tuning the hop-up is that the BB will travel upwards (which is exactly what hop-up is all about), which can affect accuracy. This makes sniping and long range combat the pipedream. Sorry Novritsch...
+
+Another problem with airsoft is the **"one hit rule"** (**if you've been hit by a BB once, you're dead.**). And it applies to **everyone** - even to those who are supposed to withstand the gunfire (such as heavily armoured CQB troopers, wearers of 6B22/IOTV body armour or Altyn helmet etc). In real life, the body armour is supposed to protect you from the bullet impact, to absorb the bullet's energy, and even bareskin gunshots are not instantly lethal - while i.e. .50 cal can easily kill the person in one shot by causing heavy bleeding, assault rifle (5.56x45, 5.45x39) and SMG (9x19, 9x18, .45 ACP) gunshot wounds can be easily treatable in the field.
+
+To simulate this fact, various FPS and milsim/tactical games have implemented hit (health) points, or HP. In some games, the player can regenerate the HP if they haven't been taking damage at least some time.
+
+Unlike with airsoft, this is possible with laser tag.
+
+Personal note: My goal is to combine airsoft replica look and laser tag technology to prove that laser tag is not "just another game" but can be a very capable and versatile competitor to airsoft.
 
 ### "Laser tag doesn't deliver adrenaline because of no pain"
 
@@ -25,7 +39,9 @@ Laser tag sensors have LEDs and vibration motors that indicate being hit. The ve
 
 ### "You can cheat in laser tag"
 
-**You can cheat in airsoft too.** **Airsoft cheating** is usually done by **not acknowledging yourself as hit** (rus. _маклауд/несознанщик_, jap. _ゾンビー_).
+**You can cheat in airsoft too.**
+
+**Airsoft cheating** is usually done by **not acknowledging yourself as hit** (rus. _маклауд/несознанщик_, jap. _ゾンビー_).
 
 Generally, in **airsoft,** there's a **"one hit rule"** - namely, **if you've been hit by a BB once, you're dead.** **Continuing combat after being hit** by the BB is breaking the **"one hit rule"** and is considered as **cheating**.
 
